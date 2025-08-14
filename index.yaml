@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  springboot-demo:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2025-08-14T15:10:01.341337608+05:30"
+    description: Minimal Helm chart for a Spring Boot web app
+    digest: 3265baad9e947b99c42e1746315a2ce07e68e3514e75ead8e0c51075270ea68c
+    name: springboot-demo
+    type: application
+    urls:
+    - https://github.com/dnyanesh12345678/my-helm-repository.git/springboot-demo-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-08-14T15:10:01.340784925+05:30"
