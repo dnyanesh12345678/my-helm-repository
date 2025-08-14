@@ -1,0 +1,7 @@
+apiVersion: v2
+name: springboot-demo
+description: Minimal Helm chart for a Spring Boot web app
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
+
