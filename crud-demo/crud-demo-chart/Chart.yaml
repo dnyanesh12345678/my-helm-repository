@@ -1,0 +1,6 @@
+apiVersion: v2
+name: crud-demo
+description: A simple CRUD Spring Boot app
+version: 0.1.0         # Helm chart version
+appVersion: "1.0.0"    # Docker image version
+
